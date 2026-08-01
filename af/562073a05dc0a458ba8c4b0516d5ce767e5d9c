@@ -1,0 +1,258 @@
+ch03/03_mcp_agent_stdio_server.py
+  5901a70072a4f177 1-38
+01_first_agent.py
+  fdf57e72c3ef8910 1
+  68b2535c7ffa77f6 2-27
+ch03/06_mcp_time_travel_tracker.py
+  68b2535c7ffa77f6 1-21
+.idea/AAIA.iml
+  68b2535c7ffa77f6 1-10
+.idea/modules.xml
+  68b2535c7ffa77f6 1-8
+08_agent_with_tools_tracing.py
+  fdf57e72c3ef8910 1-79
+ch03/01_claude_mcp_server.py
+  fdf57e72c3ef8910 1-14
+ch03/04_mcp_agent_server_files.py
+  5901a70072a4f177 1-43
+.idea/vcs.xml
+  68b2535c7ffa77f6 1-6
+ch03/05_time_travel_agent.py
+  5901a70072a4f177 1-49
+ch03/06_time_travel_agent_mcp_stdio.py
+  68b2535c7ffa77f6 1-50
+02_setting_agent_model_parameters.py
+  fdf57e72c3ef8910 1-34
+requirements.txt
+  68b2535c7ffa77f6 1-31
+ch03/02_mcp_agent_sse_server.py
+  5901a70072a4f177 1-37
+04_output_types.py
+  fdf57e72c3ef8910 1-40
+07_agent_with_tool.py
+  fdf57e72c3ef8910 1-63
+03_output_types_basic.py
+  fdf57e72c3ef8910 1-35
+.idea/misc.xml
+  68b2535c7ffa77f6 1-7
+.idea/inspectionProfiles/profiles_settings.xml
+  68b2535c7ffa77f6 1-6
+.idea/.gitignore
+  68b2535c7ffa77f6 1-8
+.idea/inspectionProfiles/Project_Default.xml
+  68b2535c7ffa77f6 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.0.8",
+  "base_commit_sha": "af562073a05dc0a458ba8c4b0516d5ce767e5d9c",
+  "prompts": {
+    "5901a70072a4f177": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb712-c73d-7180-93a9-fa1eccb96db8",
+        "model": "gpt-5.5"
+      },
+      "human_author": "林炳强 <linbingqiang@cmhi.chinamobile.com>",
+      "messages": [],
+      "total_additions": 167,
+      "total_deletions": 0,
+      "accepted_lines": 167,
+      "overriden_lines": 0
+    },
+    "68b2535c7ffa77f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb5e2-f236-7631-b37a-4fca6009034f",
+        "model": "gpt-5.5"
+      },
+      "human_author": "林炳强 <linbingqiang@cmhi.chinamobile.com>",
+      "messages": [],
+      "total_additions": 229,
+      "total_deletions": 0,
+      "accepted_lines": 226,
+      "overriden_lines": 0
+    },
+    "fdf57e72c3ef8910": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb706-984a-7230-9de1-f46dc09da976",
+        "model": "gpt-5.5"
+      },
+      "human_author": "林炳强 <linbingqiang@cmhi.chinamobile.com>",
+      "messages": [],
+      "total_additions": 307,
+      "total_deletions": 4,
+      "accepted_lines": 306,
+      "overriden_lines": 0
+    }
+  },
+  "commit_stats": {
+    "git_diff_added_lines": 660,
+    "git_diff_deleted_lines": 0,
+    "ai_additions": 659,
+    "ai_accepted": 659,
+    "BYMC": 1,
+    "mixed_additions": 0,
+    "BYAC": 659,
+    "BYRC": 0,
+    "per_file": {
+      ".gitignore": {
+        "BYMC": [
+          "1"
+        ],
+        "BYAC": [],
+        "BYRC": []
+      },
+      ".idea/.gitignore": {
+        "BYMC": [],
+        "BYAC": [
+          "1-8"
+        ],
+        "BYRC": []
+      },
+      ".idea/AAIA.iml": {
+        "BYMC": [],
+        "BYAC": [
+          "1-10"
+        ],
+        "BYRC": []
+      },
+      ".idea/inspectionProfiles/Project_Default.xml": {
+        "BYMC": [],
+        "BYAC": [
+          "1-53"
+        ],
+        "BYRC": []
+      },
+      ".idea/inspectionProfiles/profiles_settings.xml": {
+        "BYMC": [],
+        "BYAC": [
+          "1-6"
+        ],
+        "BYRC": []
+      },
+      ".idea/misc.xml": {
+        "BYMC": [],
+        "BYAC": [
+          "1-7"
+        ],
+        "BYRC": []
+      },
+      ".idea/modules.xml": {
+        "BYMC": [],
+        "BYAC": [
+          "1-8"
+        ],
+        "BYRC": []
+      },
+      ".idea/vcs.xml": {
+        "BYMC": [],
+        "BYAC": [
+          "1-6"
+        ],
+        "BYRC": []
+      },
+      "01_first_agent.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-27"
+        ],
+        "BYRC": []
+      },
+      "02_setting_agent_model_parameters.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-34"
+        ],
+        "BYRC": []
+      },
+      "03_output_types_basic.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-35"
+        ],
+        "BYRC": []
+      },
+      "04_output_types.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-40"
+        ],
+        "BYRC": []
+      },
+      "07_agent_with_tool.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-63"
+        ],
+        "BYRC": []
+      },
+      "08_agent_with_tools_tracing.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-79"
+        ],
+        "BYRC": []
+      },
+      "ch03/01_claude_mcp_server.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-14"
+        ],
+        "BYRC": []
+      },
+      "ch03/02_mcp_agent_sse_server.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-37"
+        ],
+        "BYRC": []
+      },
+      "ch03/03_mcp_agent_stdio_server.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-38"
+        ],
+        "BYRC": []
+      },
+      "ch03/04_mcp_agent_server_files.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-43"
+        ],
+        "BYRC": []
+      },
+      "ch03/05_time_travel_agent.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-49"
+        ],
+        "BYRC": []
+      },
+      "ch03/06_mcp_time_travel_tracker.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-21"
+        ],
+        "BYRC": []
+      },
+      "ch03/06_time_travel_agent_mcp_stdio.py": {
+        "BYMC": [],
+        "BYAC": [
+          "1-50"
+        ],
+        "BYRC": []
+      },
+      "requirements.txt": {
+        "BYMC": [],
+        "BYAC": [
+          "1-31"
+        ],
+        "BYRC": []
+      }
+    }
+  },
+  "commit_timestamp": 1785576258,
+  "requirement_id": ""
+}
